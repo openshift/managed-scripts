@@ -23,7 +23,7 @@ spec:
             description: Git revision from SNAPSHOT
         steps:
           - name: parse
-            image: registry.access.redhat.com/ubi8/ubi:8.10-1786322297@sha256:c3c7184394ffb0224e2361a8ce78193aa04601375eae638e66083a8d45afa9b3
+            image: registry.access.redhat.com/ubi8/ubi:8.10-1796232539@sha256:a8d7b9f3c73615d101fd00f4990f7a41d8d79b6302a1e0853aad517e0f319930
             script: |
               #!/bin/bash
               set -ex
@@ -69,7 +69,7 @@ spec:
           - name: source
         steps:
           - name: validation
-            image: registry.access.redhat.com/ubi8/ubi:8.10-1786322297@sha256:c3c7184394ffb0224e2361a8ce78193aa04601375eae638e66083a8d45afa9b3
+            image: registry.access.redhat.com/ubi8/ubi:8.10-1796232539@sha256:a8d7b9f3c73615d101fd00f4990f7a41d8d79b6302a1e0853aad517e0f319930
             workingDir: $(workspaces.source.path)/source
             script: |
               #!/bin/bash
