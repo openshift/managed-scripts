@@ -3,7 +3,7 @@
 # image on Red Hat Hardened Images bases. Do NOT parameterize the base images
 # via ARG — Renovate/MintMaker can only pin digest updates on literal FROM lines.
 
-FROM registry.access.redhat.com/ubi8/ubi:8.10-1779891713 AS build-stage0
+FROM registry.access.redhat.com/ubi8/ubi:8.10-1796816662@sha256:97884199d05727fd9d36ce51885a80a2f96a4184b45045be9f44d244b90af1d9 AS build-stage0
 
 ARG OC_VERSION="stable-4.15"
 ENV OC_URL="https://mirror.openshift.com/pub/openshift-v4/x86_64/clients/ocp/${OC_VERSION}"
